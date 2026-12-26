@@ -9,8 +9,8 @@
   </p>
 
   <p align="center">
-    <strong>Computer Science Undergraduate @ Indian Institute of Information Technology (IIIT) Sonepat</strong><br/>
-    Architecting production-grade full-stack systems, edge computer vision pipelines, and resilient LLM evaluation harnesses.
+    <strong>B.Tech Information Technology Undergraduate @ Indian Institute of Information Technology (IIIT) Sonepat</strong><br/>
+    Building websites, AI-powered web apps, Python tools and GPU benchmarks. Open to freelance work.
   </p>
 </div>
 
@@ -18,7 +18,7 @@
 
 ### 📌 Engineering Impact & Benchmarks
 - 🎯 **350+ Multi-Turn LLM Trajectory Audits** evaluated across frontier AI models with a **98%+ quality acceptance rate** using rigorous Claim-Evidence-Impact validation.
-- ⚡ **Real-Time Biometric Anti-Spoofing** engine engineered with **97.8% classification accuracy** and sub-50ms inference latency against presentation attacks.
+- ⚡ **KernelForge** CUDA C++ benchmark suite on a Tesla T4, with 245 passing checks and published profiler evidence.
 - 🩺 **Multimodal Healthcare OCR & Simplifier** parsing clinical test reports and prescriptions with Google Gemini Multimodal AI and local persistence.
 - 💡 **200+ DSA Algorithms Solved** with strong focus on runtime efficiency, space complexity, and scalable data patterns.
 
@@ -29,16 +29,15 @@
 <table>
   <tr>
     <td width="50%">
-      <h3 align="center">🛡️ Biometric Anti-Spoofing System</h3>
+      <h3 align="center">⚙️ KernelForge</h3>
       <p align="center">
-        <a href="https://github.com/vedumeena01/ai-face-anti-spoofing"><b>github.com/vedumeena01/ai-face-anti-spoofing</b></a>
+        <a href="https://github.com/vedumeena01/KernelForge"><b>github.com/vedumeena01/KernelForge</b></a>
       </p>
-      <p>Real-time facial liveness and biometric anti-spoofing security engine with AES-256 encrypted vector embeddings. Reaches <b>97.8% accuracy</b> at <b>sub-50ms inference latency</b> to defeat 2D photo, video replay, and silicone mask attacks.</p>
+      <p>CUDA C++ benchmark suite for reduction, transpose, vector fusion and matrix multiplication on a Tesla T4, with CPU reference checks and a <a href="https://vedumeena01.github.io/KernelForge/">live browser demo</a>.</p>
       <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-        <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
-        <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+        <img src="https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white"/>
+        <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white"/>
+        <img src="https://img.shields.io/badge/WebGPU-005A9C?style=flat-square"/>
       </p>
     </td>
     <td width="50%">
@@ -61,12 +60,10 @@
       <p align="center">
         <a href="https://github.com/vedumeena01/devflow-task-platform"><b>github.com/vedumeena01/devflow-task-platform</b></a>
       </p>
-      <p>Full-Stack collaborative project and task management system featuring role-based access control, sprint analytics, JWT token authentication, and optimized REST APIs.</p>
+      <p>Kanban task board and Express REST API with task filtering, a JWT demo login and automated API tests.</p>
       <p>
-        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
         <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/>
         <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
-        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
       </p>
     </td>
     <td width="50%">
@@ -74,7 +71,7 @@
       <p align="center">
         <a href="https://github.com/vedumeena01/video-to-text-captioning"><b>github.com/vedumeena01/video-to-text-captioning</b></a>
       </p>
-      <p>End-to-end multimodal video captioning pipeline using dual-backbone encoder (ResNet-152 + C3D) with Transformer sequence decoder for spatiotemporal sequence modeling.</p>
+      <p>Experimental video captioning pipeline trained on MSR-VTT clips, using a dual-backbone encoder (ResNet-152 + C3D) with Transformer sequence decoder for spatiotemporal sequence modeling.</p>
       <p>
         <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
         <img src="https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
