@@ -1,155 +1,87 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/vedumeena01/vedumeena01/main/assets/banner.svg" alt="Ved Prakash Meena - Software & Applied AI Systems Engineer" width="100%"/>
 
-  <p align="center">
-    <a href="https://vedumeena01.github.io"><img src="https://img.shields.io/badge/Portfolio-vedumeena01.github.io-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white"/></a>
-    <a href="https://linkedin.com/in/vedprakash-meena-58a427309"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-    <a href="https://github.com/vedumeena01"><img src="https://img.shields.io/badge/GitHub-vedumeena01-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-    <a href="mailto:vedumeena01@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  </p>
+<a href="https://vedumeena01.github.io"><img src="./assets/banner.svg" width="100%" alt="Ved Prakash Meena. Information Technology undergraduate at the Indian Institute of Information Technology (IIIT) Sonepat. Open to freelance work."></a>
 
-  <p align="center">
-    <strong>B.Tech Information Technology Undergraduate @ Indian Institute of Information Technology (IIIT) Sonepat</strong><br/>
-    Building websites, AI-powered web apps, Python tools and GPU benchmarks. Open to freelance work.
-  </p>
+<a href="https://vedumeena01.github.io"><img src="./assets/btn-portfolio.svg" width="160" alt="Portfolio"></a>
+<a href="https://linkedin.com/in/vedprakash-meena-58a427309"><img src="./assets/btn-linkedin.svg" width="160" alt="LinkedIn"></a>
+<a href="mailto:vedumeena01@gmail.com"><img src="./assets/btn-email.svg" width="160" alt="Email me"></a>
+<a href="https://vedumeena01.github.io/KernelForge/"><img src="./assets/btn-demo.svg" width="160" alt="KernelForge GPU demo"></a>
+
+I'm a B.Tech Information Technology undergraduate at IIIT Sonepat.<br>
+I build websites, AI-powered web apps, Python tools and GPU benchmarks, and **I'm open to freelance work**.
+
+[Projects](#projects) &nbsp;·&nbsp; [Stack](#stack) &nbsp;·&nbsp; [GitHub activity](#github-activity) &nbsp;·&nbsp; [Contact](#contact)
+
+<img src="./assets/numbers-ai.svg" width="410" alt="350+ multi-turn LLM trajectory audits, with a 98%+ quality acceptance rate">
+<img src="./assets/numbers-code.svg" width="410" alt="245 KernelForge checks passing, and 200+ DSA problems solved">
+
 </div>
 
----
+## Projects
 
-### 📌 Engineering Impact & Benchmarks
-- 🎯 **350+ Multi-Turn LLM Trajectory Audits** evaluated across frontier AI models with a **98%+ quality acceptance rate** using rigorous Claim-Evidence-Impact validation.
-- ⚡ **KernelForge** CUDA C++ benchmark suite on a Tesla T4, with 245 passing checks and published profiler evidence.
-- 🩺 **Multimodal Healthcare OCR & Simplifier** parsing clinical test reports and prescriptions with Google Gemini Multimodal AI and local persistence.
-- 💡 **200+ DSA Algorithms Solved** with strong focus on runtime efficiency, space complexity, and scalable data patterns.
+Each card opens its repository.
 
----
+<div align="center">
 
-### 🚀 Flagship Repositories & Systems
+<a href="https://github.com/vedumeena01/KernelForge"><img src="./assets/kernelforge.svg" width="410" alt="KernelForge: CUDA C++ benchmarks on a Tesla T4 with CPU reference checks and a live browser demo"></a>
+<a href="https://github.com/vedumeena01/medicare"><img src="./assets/mediexplain.svg" width="410" alt="MediExplain AI: turns lab reports and prescriptions into plain English or Hindi with Google Gemini"></a>
+<a href="https://github.com/vedumeena01/omni-gate"><img src="./assets/omnigate.svg" width="410" alt="OmniGate: OpenAI-compatible LLM gateway with caching, guardrails, rate limiting and fallback routing"></a>
+<a href="https://github.com/vedumeena01/aiflow"><img src="./assets/autoflow.svg" width="410" alt="AutoFlow AI: visual editor for multi-agent AI workflows, with export to LangGraph Python or TypeScript"></a>
+<a href="https://github.com/vedumeena01/video-to-text-captioning"><img src="./assets/captioning.svg" width="410" alt="Video-to-text captioning: captions MSR-VTT clips with ResNet-152, C3D and a Transformer decoder"></a>
+<a href="https://github.com/vedumeena01/alpha-council"><img src="./assets/alphacouncil.svg" width="410" alt="AlphaCouncil: research prototype for backtesting trading strategies and risk rules on Indian equities"></a>
+<a href="https://github.com/vedumeena01/devflow-task-platform"><img src="./assets/devflow.svg" width="410" alt="DevFlow: Kanban board and Express REST API with a JWT demo login and automated API tests"></a>
+<a href="https://github.com/vedumeena01/line-following-maze-solver"><img src="./assets/robot.svg" width="410" alt="Line-following robot: Arduino robot with PID steering in C++, plus a Python maze path simulator"></a>
+
+</div>
+
+<details>
+<summary><b>What the KernelForge runs on a Tesla T4 showed</b></summary>
+<br>
+
+| Experiment | Kernel result | Effect on the full operation |
+| :-- | :-- | :-- |
+| Warp shuffles vs shared-memory reduction | 43% lower median kernel time | 4.0% and 8.9% less total time |
+| Padded vs unpadded 32 × 32 transpose | Up to 1.92× faster, with zero bank conflicts | 2.4–2.5% less total time |
+| Fused vs two-pass vector operation | 1.74–1.76× faster | 1.6–3.4% more total time in these runs |
+
+[Measurements and profiler evidence](https://github.com/vedumeena01/KernelForge/blob/main/docs/T4_RESULTS.md) · [Live browser demo](https://vedumeena01.github.io/KernelForge/)
+
+</details>
+
+<details>
+<summary><b>More things I've built</b></summary>
+<br>
+
+| Project | What it is |
+| :-- | :-- |
+| [BuzzParty](https://github.com/vedumeena01/buzzparty-multiplayer) | Live multiplayer trivia and buzzer game. Players join from their phones with a QR code. |
+| [AlgoVision](https://github.com/vedumeena01/algovision-visualizer) | Interactive visualizer for bubble, insertion, selection and quick sort. |
+| [Boatyard Bash](https://github.com/vedumeena01/boatyard-bash) | Responsive event website with a schedule, FAQ and RSVP form demo. |
+| [Game theory simulations](https://github.com/vedumeena01/coodinboot) | Python models of Nash equilibrium, strategic decisions and resource bidding. |
+
+</details>
+
+## Stack
 
 <table>
-  <tr>
-    <td width="50%">
-      <h3 align="center">⚙️ KernelForge</h3>
-      <p align="center">
-        <a href="https://github.com/vedumeena01/KernelForge"><b>github.com/vedumeena01/KernelForge</b></a>
-      </p>
-      <p>CUDA C++ benchmark suite for reduction, transpose, vector fusion and matrix multiplication on a Tesla T4, with CPU reference checks and a <a href="https://vedumeena01.github.io/KernelForge/">live browser demo</a>.</p>
-      <p>
-        <img src="https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white"/>
-        <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white"/>
-        <img src="https://img.shields.io/badge/WebGPU-005A9C?style=flat-square"/>
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center">🩺 MediExplain AI (Medicare)</h3>
-      <p align="center">
-        <a href="https://github.com/vedumeena01/medicare"><b>github.com/vedumeena01/medicare</b></a>
-      </p>
-      <p>Intelligent bilingual clinical diagnostic simplifier and prescription schedule generator. Utilizes Google Gemini Multimodal AI for OCR parameter extraction, risk stratification, and patient-friendly Hindi/English translation.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Next.js%2016-000000?style=flat-square&logo=next.js&logoColor=white"/>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Gemini%20Multimodal-4285F4?style=flat-square&logo=google&logoColor=white"/>
-        <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3 align="center">💼 DevFlow Task Platform</h3>
-      <p align="center">
-        <a href="https://github.com/vedumeena01/devflow-task-platform"><b>github.com/vedumeena01/devflow-task-platform</b></a>
-      </p>
-      <p>Kanban task board and Express REST API with task filtering, a JWT demo login and automated API tests.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center">🎬 Video-to-Text Captioning</h3>
-      <p align="center">
-        <a href="https://github.com/vedumeena01/video-to-text-captioning"><b>github.com/vedumeena01/video-to-text-captioning</b></a>
-      </p>
-      <p>Experimental video captioning pipeline trained on MSR-VTT clips, using a dual-backbone encoder (ResNet-152 + C3D) with Transformer sequence decoder for spatiotemporal sequence modeling.</p>
-      <p>
-        <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
-        <img src="https://img.shields.io/badge/Computer_Vision-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
-      </p>
-    </td>
-  </tr>
+<tr><td><b>Languages</b></td><td><img src="https://img.shields.io/badge/Python-161F2D?style=flat-square&logo=python&logoColor=DCE9F7" height="24" alt="Python"> <img src="https://img.shields.io/badge/C%2B%2B-161F2D?style=flat-square&logo=cplusplus&logoColor=DCE9F7" height="24" alt="C++"> <img src="https://img.shields.io/badge/TypeScript-161F2D?style=flat-square&logo=typescript&logoColor=DCE9F7" height="24" alt="TypeScript"> <img src="https://img.shields.io/badge/JavaScript-161F2D?style=flat-square&logo=javascript&logoColor=DCE9F7" height="24" alt="JavaScript"> <img src="https://img.shields.io/badge/SQL-161F2D?style=flat-square&logo=mysql&logoColor=DCE9F7" height="24" alt="SQL"></td></tr>
+<tr><td><b>Frontend</b></td><td><img src="https://img.shields.io/badge/Next.js-161F2D?style=flat-square&logo=nextdotjs&logoColor=DCE9F7" height="24" alt="Next.js"> <img src="https://img.shields.io/badge/React-161F2D?style=flat-square&logo=react&logoColor=DCE9F7" height="24" alt="React"> <img src="https://img.shields.io/badge/Tailwind%20CSS-161F2D?style=flat-square&logo=tailwindcss&logoColor=DCE9F7" height="24" alt="Tailwind CSS"> <img src="https://img.shields.io/badge/HTML5-161F2D?style=flat-square&logo=html5&logoColor=DCE9F7" height="24" alt="HTML5"> <img src="https://img.shields.io/badge/CSS3-161F2D?style=flat-square&logo=css&logoColor=DCE9F7" height="24" alt="CSS3"></td></tr>
+<tr><td><b>Backend</b></td><td><img src="https://img.shields.io/badge/Node.js-161F2D?style=flat-square&logo=nodedotjs&logoColor=DCE9F7" height="24" alt="Node.js"> <img src="https://img.shields.io/badge/Express-161F2D?style=flat-square&logo=express&logoColor=DCE9F7" height="24" alt="Express"> <img src="https://img.shields.io/badge/FastAPI-161F2D?style=flat-square&logo=fastapi&logoColor=DCE9F7" height="24" alt="FastAPI"> <img src="https://img.shields.io/badge/REST%20APIs-161F2D?style=flat-square&logo=postman&logoColor=DCE9F7" height="24" alt="REST APIs"> <img src="https://img.shields.io/badge/JWT-161F2D?style=flat-square&logo=jsonwebtokens&logoColor=DCE9F7" height="24" alt="JWT"></td></tr>
+<tr><td><b>AI and vision</b></td><td><img src="https://img.shields.io/badge/PyTorch-161F2D?style=flat-square&logo=pytorch&logoColor=DCE9F7" height="24" alt="PyTorch"> <img src="https://img.shields.io/badge/OpenCV-161F2D?style=flat-square&logo=opencv&logoColor=DCE9F7" height="24" alt="OpenCV"> <img src="https://img.shields.io/badge/Hugging%20Face-161F2D?style=flat-square&logo=huggingface&logoColor=DCE9F7" height="24" alt="Hugging Face"> <img src="https://img.shields.io/badge/LLM%20alignment%20and%20RLHF-161F2D?style=flat-square" height="24" alt="LLM alignment and RLHF"></td></tr>
+<tr><td><b>Data and DevOps</b></td><td><img src="https://img.shields.io/badge/MongoDB-161F2D?style=flat-square&logo=mongodb&logoColor=DCE9F7" height="24" alt="MongoDB"> <img src="https://img.shields.io/badge/PostgreSQL-161F2D?style=flat-square&logo=postgresql&logoColor=DCE9F7" height="24" alt="PostgreSQL"> <img src="https://img.shields.io/badge/Git-161F2D?style=flat-square&logo=git&logoColor=DCE9F7" height="24" alt="Git"> <img src="https://img.shields.io/badge/GitHub%20Actions-161F2D?style=flat-square&logo=githubactions&logoColor=DCE9F7" height="24" alt="GitHub Actions"> <img src="https://img.shields.io/badge/Docker-161F2D?style=flat-square&logo=docker&logoColor=DCE9F7" height="24" alt="Docker"></td></tr>
 </table>
 
----
-
-### 🛠️ Technical Stack & Skills
+## GitHub activity
 
 <div align="center">
-  <table border="0">
-    <tr>
-      <td align="left"><strong>Languages</strong></td>
-      <td>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-        <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white"/>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-        <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-      </td>
-    </tr>
-    <tr>
-      <td align="left"><strong>Frontend & UI</strong></td>
-      <td>
-        <img src="https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=next.js&logoColor=white"/>
-        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-        <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-      </td>
-    </tr>
-    <tr>
-      <td align="left"><strong>Backend & Systems</strong></td>
-      <td>
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-        <img src="https://img.shields.io/badge/REST_APIs-005571?style=flat-square&logo=postman&logoColor=white"/>
-        <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
-      </td>
-    </tr>
-    <tr>
-      <td align="left"><strong>AI, ML & Vision</strong></td>
-      <td>
-        <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
-        <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
-        <img src="https://img.shields.io/badge/LLM_Alignment_%26_RLHF-8A2BE2?style=flat-square"/>
-      </td>
-    </tr>
-    <tr>
-      <td align="left"><strong>Databases & DevOps</strong></td>
-      <td>
-        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-        <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-      </td>
-    </tr>
-  </table>
+
+<img src="https://github-readme-stats-eight-theta.vercel.app/api?username=vedumeena01&show_icons=true&count_private=true&bg_color=080B11&title_color=FF6A3D&text_color=DCE9F7&icon_color=7FA6D6&hide_border=true" height="165" alt="Live GitHub stats for vedumeena01">
+<img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=vedumeena01&hide=html,css&langs_count=6&layout=compact&bg_color=080B11&title_color=FF6A3D&text_color=DCE9F7&icon_color=7FA6D6&hide_border=true" height="165" alt="Most used languages across vedumeena01's repositories">
+
 </div>
 
----
+## Contact
 
-### 📊 GitHub Activity & Metrics
+Have a website, an AI feature or a Python tool in mind? Email me at [vedumeena01@gmail.com](mailto:vedumeena01@gmail.com) or message me on [LinkedIn](https://linkedin.com/in/vedprakash-meena-58a427309).
 
-<div align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=vedumeena01&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="150" alt="Stats Graph"/>
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=vedumeena01&hide=html,css&langs_count=6&layout=compact&theme=tokyonight&hide_border=true" height="150" alt="Top Languages"/>
-</div>
-
----
-
-<div align="center">
-  <sub>Designed with precision by <b>Ved Prakash Meena</b> • Connect on <a href="https://linkedin.com/in/vedprakash-meena-58a427309">LinkedIn</a></sub>
-</div>
+<img src="./assets/footer.svg" width="100%" alt="">

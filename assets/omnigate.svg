@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 282" width="480" height="282" role="img" aria-label="OmniGate: OpenAI-compatible LLM gateway with caching, guardrails, rate limiting and fallback routing."><title>OmniGate: OpenAI-compatible LLM gateway with caching, guardrails, rate limiting and fallback routing.</title><style>.s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif}
+.m{font-family:ui-monospace,SFMono-Regular,'Cascadia Mono',Consolas,'Liberation Mono',monospace}
+.x{animation:x 2.8s linear infinite}@keyframes x{0%{transform:none;opacity:1}62%{transform:translateX(163px);opacity:1}80%,100%{transform:translateX(163px);opacity:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important}.mv{display:none}}</style><defs><clipPath id="k"><rect width="480" height="156"/></clipPath></defs>
+<rect x=".75" y=".75" width="478.5" height="280.5" rx="15" fill="#080B11" stroke="#1E2734" stroke-width="1.5"/>
+<g clip-path="url(#k)"><g fill="none" stroke="#2B394D" stroke-width="1.5"><path d="M44 42H214M44 82H214M44 122H214M228 42H350"/><path d="M228 42C300 42 290 78 350 78" stroke-dasharray="4 4"/></g>
+<rect x="214" y="20" width="14" height="122" rx="7" fill="#7FA6D6"/>
+<g class="s" font-size="13.5" fill="#DCE9F7" text-anchor="middle"><rect x="350" y="28" width="88" height="27" rx="7" fill="#0D121B" stroke="#3A4A60"/><text x="394" y="46">primary</text><rect x="350" y="65" width="88" height="27" rx="7" fill="#0D121B" stroke="#3A4A60"/><text x="394" y="83">fallback</text></g>
+<text class="s" x="242" y="91" font-size="13.5" fill="#8C9AAE">cached reply</text><text class="s" x="242" y="127" font-size="13.5" fill="#FF6A3D">blocked by guardrails</text>
+<circle class="mv" r="5" fill="#DCE9F7"><animateMotion dur="3.4s" repeatCount="indefinite" path="M44 42H350"/></circle>
+<circle class="mv" r="5" fill="#DCE9F7"><animateMotion dur="3.4s" begin="-1.7s" repeatCount="indefinite" path="M44 42H228C300 42 290 78 350 78"/></circle>
+<circle class="mv" r="5" fill="#7FA6D6"><animateMotion dur="2.6s" repeatCount="indefinite" path="M44 82H208H44"/></circle>
+<circle class="mv x" cx="44" cy="122" r="5" fill="#FF6A3D"/></g><path d="M28 157H452" stroke="#1E2734"/>
+<text class="s" x="28" y="194" font-size="22" font-weight="650" fill="#F4F8FC">OmniGate</text>
+<path d="M437 193L450 180M440 180H450V190" fill="none" stroke="#FF6A3D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="s" font-size="15.5" fill="#B4C1D1"><tspan x="28" y="219">OpenAI-compatible LLM gateway with caching,</tspan><tspan x="28" y="239">guardrails, rate limiting and fallback routing.</tspan></text>
+<text class="m" x="28" y="264" font-size="13" fill="#7FA6D6">Python, FastAPI, Docker</text></svg>
