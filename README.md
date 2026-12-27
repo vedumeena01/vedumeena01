@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://vedumeena01.github.io"><img src="./assets/banner.svg" width="100%" alt="Ved Prakash Meena. Information Technology undergraduate at the Indian Institute of Information Technology (IIIT) Sonepat. Open to freelance work."></a>
+<a href="https://vedumeena01.github.io"><img src="./assets/banner.svg" width="100%" alt="Vedprakash Meena. Information Technology undergraduate at the Indian Institute of Information Technology (IIIT) Sonepat. Open to freelance work."></a>
 
 <a href="https://vedumeena01.github.io"><img src="./assets/btn-portfolio.svg" width="160" alt="Portfolio"></a>
 <a href="https://linkedin.com/in/vedprakash-meena-58a427309"><img src="./assets/btn-linkedin.svg" width="160" alt="LinkedIn"></a>
