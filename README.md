@@ -7,12 +7,13 @@
 <a href="mailto:vedumeena01@gmail.com"><img src="./assets/btn-email.svg" width="160" alt="Email me"></a>
 <a href="https://vedumeena01.github.io/KernelForge/"><img src="./assets/btn-demo.svg" width="160" alt="KernelForge GPU demo"></a>
 
-I'm a B.Tech Information Technology undergraduate at IIIT Sonepat.<br>
-I build websites, AI-powered web apps, Python tools and GPU benchmarks, and **I'm open to freelance work**.
+I'm a final-year B.Tech Information Technology student at IIIT Sonepat.<br>
+I build agentic AI, full-stack apps and the tools that get them running.<br>
+**I'm looking for Forward Deployed Engineer roles**, and I'm open to freelance work.
 
 [Projects](#projects) &nbsp;·&nbsp; [Stack](#stack) &nbsp;·&nbsp; [GitHub activity](#github-activity) &nbsp;·&nbsp; [Contact](#contact)
 
-<img src="./assets/numbers-ai.svg" width="410" alt="350+ multi-turn LLM trajectory audits, with a 98%+ quality acceptance rate">
+<img src="./assets/numbers-projects.svg" width="410" alt="343 RailSakshya AI tests and 225 WeightGuard tests">
 <img src="./assets/numbers-code.svg" width="410" alt="245 KernelForge checks passing, and 200+ DSA problems solved">
 
 </div>
@@ -23,10 +24,12 @@ Each card opens its repository.
 
 <div align="center">
 
-<a href="https://github.com/vedumeena01/KernelForge"><img src="./assets/kernelforge.svg" width="410" alt="KernelForge: CUDA C++ benchmarks on a Tesla T4 with CPU reference checks and a live browser demo"></a>
-<a href="https://github.com/vedumeena01/medicare"><img src="./assets/mediexplain.svg" width="410" alt="MediExplain AI: turns lab reports and prescriptions into plain English or Hindi with Google Gemini"></a>
+<a href="https://github.com/vedumeena01/railsakshya-ai"><img src="./assets/railsakshya.svg" width="410" alt="RailSakshya AI: offline review of recorded railway gate calls in Telugu, Hindi and English, with a person deciding unclear cases"></a>
+<a href="https://github.com/vedumeena01/courier-weight-audit-engine"><img src="./assets/weightguard.svg" width="410" alt="WeightGuard: checks courier weight charges in India and shows which ones are worth disputing"></a>
 <a href="https://github.com/vedumeena01/omni-gate"><img src="./assets/omnigate.svg" width="410" alt="OmniGate: OpenAI-compatible LLM gateway with caching, guardrails, rate limiting and fallback routing"></a>
 <a href="https://github.com/vedumeena01/aiflow"><img src="./assets/autoflow.svg" width="410" alt="AutoFlow AI: visual editor for multi-agent AI workflows, with export to LangGraph Python or TypeScript"></a>
+<a href="https://github.com/vedumeena01/medicare"><img src="./assets/mediexplain.svg" width="410" alt="MediExplain AI: turns lab reports and prescriptions into plain English or Hindi with Google Gemini"></a>
+<a href="https://github.com/vedumeena01/KernelForge"><img src="./assets/kernelforge.svg" width="410" alt="KernelForge: CUDA C++ benchmarks on a Tesla T4 with CPU reference checks and a live browser demo"></a>
 <a href="https://github.com/vedumeena01/video-to-text-captioning"><img src="./assets/captioning.svg" width="410" alt="Video-to-text captioning: captions MSR-VTT clips with ResNet-152, C3D and a Transformer decoder"></a>
 <a href="https://github.com/vedumeena01/alpha-council"><img src="./assets/alphacouncil.svg" width="410" alt="AlphaCouncil: research prototype for backtesting trading strategies and risk rules on Indian equities"></a>
 <a href="https://github.com/vedumeena01/devflow-task-platform"><img src="./assets/devflow.svg" width="410" alt="DevFlow: Kanban board and Express REST API with a JWT demo login and automated API tests"></a>
@@ -82,6 +85,6 @@ Each card opens its repository.
 
 ## Contact
 
-Have a website, an AI feature or a Python tool in mind? Email me at [vedumeena01@gmail.com](mailto:vedumeena01@gmail.com) or message me on [LinkedIn](https://linkedin.com/in/vedprakash-meena-58a427309).
+Have a slow or messy process that needs a tool? Email me at [vedumeena01@gmail.com](mailto:vedumeena01@gmail.com) or message me on [LinkedIn](https://linkedin.com/in/vedprakash-meena-58a427309).
 
 <img src="./assets/footer.svg" width="100%" alt="">

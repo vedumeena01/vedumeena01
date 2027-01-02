@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 282" width="480" height="282" role="img" aria-label="WeightGuard: Checks courier weight charges in India and shows which ones are worth disputing."><title>WeightGuard: Checks courier weight charges in India and shows which ones are worth disputing.</title><style>.s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif}
+.m{font-family:ui-monospace,SFMono-Regular,'Cascadia Mono',Consolas,'Liberation Mono',monospace}</style>
+<rect x=".75" y=".75" width="478.5" height="280.5" rx="15" fill="#080B11" stroke="#1E2734" stroke-width="1.5"/>
+<g class="s" font-size="13.5" fill="#DCE9F7"><text x="28" y="45">on the scale</text><rect x="126" y="34" width="50" height="14" rx="3" fill="#8C9AAE"/><text x="452" y="45" text-anchor="end">400 g</text><text x="28" y="85">by size</text><rect x="126" y="74" width="150" height="14" rx="3" fill="#7FA6D6"/><text x="452" y="85" text-anchor="end">1,200 g</text><text x="28" y="125">fair charge</text><rect x="126" y="114" width="188" height="14" rx="3" fill="#3FB37A"/><text x="452" y="125" text-anchor="end">1,500 g</text></g>
+<path d="M28 157H452" stroke="#1E2734"/>
+<text class="s" x="28" y="194" font-size="22" font-weight="650" fill="#F4F8FC">WeightGuard</text>
+<path d="M437 193L450 180M440 180H450V190" fill="none" stroke="#FF6A3D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="s" font-size="15.5" fill="#B4C1D1"><tspan x="28" y="219">Checks courier weight charges in India and</tspan><tspan x="28" y="239">shows which ones are worth disputing.</tspan></text>
+<text class="m" x="28" y="264" font-size="13" fill="#7FA6D6">JavaScript, runs in the browser</text></svg>
